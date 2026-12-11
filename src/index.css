@@ -42,20 +42,18 @@ h1, h2, h3 { font-family: var(--font-display); }
 }
 
 /* 404 duck */
-.duck-walker { animation: duck-walk 10s linear infinite; }
+.duck-walker { animation: duck-walk 9s linear infinite; }
 .duck-waddle { transform-box: fill-box; transform-origin: 50% 100%; animation: duck-waddle .8s ease-in-out infinite; }
-.duck-head { animation: duck-head .8s ease-in-out infinite; }
-.duck-wing { transform-box: fill-box; transform-origin: 20% 30%; animation: duck-wing 3.2s ease-in-out infinite; }
+.duck-wing { transform-box: fill-box; transform-origin: 90% 20%; animation: duck-wing .8s ease-in-out infinite; }
 .duck-leg { transform-box: fill-box; transform-origin: 50% 0; animation: duck-step .8s ease-in-out infinite; }
 .duck-leg-b { animation-delay: -.4s; }
-.duck-shadow { animation: duck-shadow .4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
-@keyframes duck-walk { from { transform: translateX(-230px) } to { transform: translateX(min(100vw, 48rem)) } }
-@keyframes duck-waddle { 0%,100% { transform: rotate(-3deg) translateY(0) } 25%,75% { transform: rotate(0) translateY(-3px) } 50% { transform: rotate(3deg) translateY(0) } }
-@keyframes duck-head { 0%,100% { transform: translate(-3px, 1px) rotate(-2deg) } 50% { transform: translate(4px, -2px) rotate(2deg) } }
-@keyframes duck-wing { 0%,85%,100% { transform: rotate(0) } 90% { transform: rotate(-7deg) } 95% { transform: rotate(2deg) } }
-@keyframes duck-step { 0% { transform: rotate(-26deg) translateY(0) } 50% { transform: rotate(26deg) translateY(0) } 75% { transform: rotate(0) translateY(-8px) } 100% { transform: rotate(-26deg) translateY(0) } }
-@keyframes duck-shadow { 50% { transform: scaleX(.94) } }
+.duck-shadow { transform-box: fill-box; transform-origin: center; animation: duck-shadow .4s ease-in-out infinite; }
+@keyframes duck-walk { from { transform: translateX(-170px) } to { transform: translateX(620px) } }
+@keyframes duck-waddle { 0%,100% { transform: rotate(-5deg) } 25%,75% { transform: rotate(0) translateY(-4px) } 50% { transform: rotate(5deg) } }
+@keyframes duck-wing { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-8deg) } }
+@keyframes duck-step { 0% { transform: rotate(-22deg) translateY(0) } 50% { transform: rotate(22deg) translateY(0) } 75% { transform: rotate(0) translateY(-9px) } 100% { transform: rotate(-22deg) translateY(0) } }
+@keyframes duck-shadow { 50% { transform: scaleX(.92) } }
 @media (prefers-reduced-motion: reduce) {
-  .duck-walker { animation: none; left: 50%; margin-left: -100px; }
-  .duck-waddle, .duck-head, .duck-wing, .duck-leg, .duck-shadow { animation: none; }
+  .duck-walker { animation: none; transform: translateX(230px); }
+  .duck-waddle, .duck-wing, .duck-leg, .duck-shadow { animation: none; }
 }
