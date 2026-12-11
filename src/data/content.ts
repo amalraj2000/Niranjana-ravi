@@ -26,7 +26,7 @@ export const education = [
     title: 'B.Sc. Computer Science',
     period: '2025–2027',
     note: 'Currently pursuing undergraduate studies.',
-    details: [['Institution', '[Add College Name]']],
+    details: [['Institution', "Providence Women's College, Calicut (Autonomous)"]],
     current: true,
   },
   {
@@ -35,8 +35,8 @@ export const education = [
     period: 'Completed in 2025',
     note: 'Qualification: Higher Secondary / Plus Two.',
     details: [
-      ['Stream', '[Add Stream]'],
-      ['CGPA / Marks', '[Add Actual Result]'],
+      ['Stream', 'Computer Science'],
+      ['CGPA', '7.83 / 9'],
     ],
   },
   {
@@ -44,7 +44,7 @@ export const education = [
     title: 'BEM Girls Higher Secondary School',
     period: 'Completed in 2023',
     note: 'Qualification: SSLC / Class 10.',
-    details: [['CGPA / Marks', '[Add Actual Result]']],
+    details: [['CGPA', '7.33 / 9']],
   },
 ]
 
