@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Mail, Send } from 'lucide-react'
+import { Mail, Phone, Send } from 'lucide-react'
 import { contact } from '../data/content'
 import { Github, Linkedin, MaybeLink, Reveal } from './ui'
 
@@ -54,6 +54,7 @@ export default function Contact() {
           <p className="mt-4 text-lg text-muted">I'm always interested in learning, connecting with the cybersecurity community, and exploring opportunities to grow my skills.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <MaybeLink href={contact.email ? `mailto:${contact.email}` : ''} pending="Email coming soon" className={social}><Mail size={16} /> Email</MaybeLink>
+            <MaybeLink href={`tel:${contact.phone.replace(/\s/g, '')}`} className={social}><Phone size={16} /> {contact.phone}</MaybeLink>
             <MaybeLink href={contact.linkedin} pending="LinkedIn coming soon" className={social}><Linkedin size={16} /> LinkedIn</MaybeLink>
             <MaybeLink href={contact.github} pending="GitHub coming soon" className={social}><Github size={16} /> GitHub</MaybeLink>
           </div>

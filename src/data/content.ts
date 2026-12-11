@@ -13,6 +13,7 @@ export const profile = {
 // Fill these in when available. Empty string = shown as "coming soon" (not clickable).
 export const contact = {
   email: 'raviniranjana5@gmail.com',
+  phone: '+91 90375 01928',
   linkedin: '', // e.g. 'https://www.linkedin.com/in/your-profile'
   github: '', // e.g. 'https://github.com/your-username'
   // To make the form really deliver messages, create a free form at https://formspree.io

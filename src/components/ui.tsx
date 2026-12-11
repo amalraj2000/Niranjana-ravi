@@ -40,7 +40,7 @@ export function Badge({ children, tone = 'muted' }: { children: ReactNode; tone?
 /** Link if href is set, otherwise a non-clickable "coming soon" label. */
 export function MaybeLink({ href, children, className = '', pending = 'Link coming soon' }: { href: string; children: ReactNode; className?: string; pending?: string }) {
   if (href) {
-    return <a href={href} target={href.startsWith('mailto:') ? undefined : '_blank'} rel="noopener noreferrer" className={className}>{children}</a>
+    return <a href={href} target={/^(mailto|tel):/.test(href) ? undefined : '_blank'} rel="noopener noreferrer" className={className}>{children}</a>
   }
   return <span aria-disabled="true" title={pending} className={`${className} cursor-not-allowed opacity-50`}>{children}</span>
 }
