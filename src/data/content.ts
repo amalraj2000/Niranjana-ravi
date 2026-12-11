@@ -37,7 +37,7 @@ export const education = [
     note: 'Qualification: Higher Secondary / Plus Two.',
     details: [
       ['Stream', 'Computer Science'],
-      ['CGPA', '7.83 / 9'],
+      ['CGPA', '7.33 / 9'],
     ],
   },
   {
@@ -45,7 +45,7 @@ export const education = [
     title: 'BEM Girls Higher Secondary School',
     period: 'Completed in 2023',
     note: 'Qualification: SSLC / Class 10.',
-    details: [['CGPA', '7.33 / 9']],
+    details: [['CGPA', '7.83 / 9']],
   },
 ]
 
