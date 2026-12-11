@@ -54,8 +54,11 @@ export default function Hero() {
         <h1 id="hero-title" className="mt-5 text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
           Securing the <span className="text-accent">Digital World</span>, One Step at a Time.
         </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-          Hi, I'm Niranjana Ravi, a Computer Science student passionate about cybersecurity, digital safety, ethical hacking, and understanding how to protect systems from evolving cyber threats. I'm building my knowledge and practical skills to pursue a career in cybersecurity.
+        <p className="mt-8 font-display text-3xl font-semibold text-white sm:text-4xl">
+          Hi, I'm <span className="text-accent">Niranjana Ravi</span>
+        </p>
+        <p className="mt-3 max-w-xl text-lg leading-relaxed text-muted">
+          A Computer Science student passionate about cybersecurity, digital safety, ethical hacking, and understanding how to protect systems from evolving cyber threats. I'm building my knowledge and practical skills to pursue a career in cybersecurity.
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
           <a href="#projects" className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:shadow-[0_0_28px_rgb(44_245_166/0.45)]">Explore My Portfolio <ArrowRight size={18} /></a>
